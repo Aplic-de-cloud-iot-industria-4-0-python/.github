@@ -6,7 +6,7 @@
 
 **Uma cafeteira de verdade ligada à nuvem, do relé ao assistente de voz.** Projeto final da disciplina Aplicação de Cloud IoT para Indústria 4.0 em Python, na Estácio Florianópolis: um Arduino GIGA R1 WiFi controla a cafeteira por relé e recebe comandos pela Arduino Cloud, por MQTT, por uma interface web e pela Alexa e Google Home.
 
-[![Estácio](https://img.shields.io/badge/Est%C3%A1cio-Ind%C3%BAstria_4.0-0B3D91?style=for-the-badge)](https://github.com/Sistemas-de-Informacao-Estacio)
+[![Estácio](https://img.shields.io/badge/Est%C3%A1cio-Ind%C3%BAstria_4.0-0B3D91?style=for-the-badge)](https://github.com/ltd-estacio)
 [![Placa](https://img.shields.io/badge/Placa-Arduino_GIGA_R1_WiFi-00878F?style=for-the-badge)](#arquitetura)
 [![Protocolo](https://img.shields.io/badge/Protocolo-MQTT_%C2%B7_HTTP-660066?style=for-the-badge)](#arquitetura)
 [![Relatório](https://img.shields.io/badge/Relat%C3%B3rio-LaTeX-008080?style=for-the-badge)](https://github.com/Aplic-de-cloud-iot-industria-4-0-python/projeto-final-iot-cloud)
@@ -101,8 +101,12 @@ flowchart LR
 |---|---|---|
 | [fritzing](https://github.com/Aplic-de-cloud-iot-industria-4-0-python/fritzing) | Cópia do Fritzing, software de automação de projeto eletrônico (EDA) para makers: protótipos em protoboard, esquemáticos e placas de circuito impresso, usado para desenhar os circuitos do projeto de Cloud IoT. | privado |
 
-A continuação do projeto, com IA conversacional e site publicado, está na organização
-[IoT-Developmente](https://github.com/IoT-Developmente) (`cafeteira-ia-iot` e `cafeteira-mqtt-website`).
+#### Continuação do projeto
+
+| Repositório | O que tem | Acesso |
+|---|---|---|
+| [cafeteira-ia-iot](https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeteira-ia-iot) | CoffeeAI Control: cafeteira com IoT, IA conversacional e interface web. O servidor Python recebe pedidos, consulta a IA (Dify) e publica comandos MQTT para o Arduino, com autenticação, SQLite, Docker e Mosquitto. | público |
+| [cafeteira-mqtt-website](https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeteira-mqtt-website) | Cafeteira com Arduino GIGA R1 WiFi controlada por MQTT, com site de controle: publica e assina tópicos para ligar e desligar o aparelho, com firmware em C++ no PlatformIO. | privado |
 
 ### Como reproduzir
 
@@ -118,6 +122,6 @@ Cada repositório traz o próprio README com o passo a passo: gravar o firmware,
 
 ### Contato
 
-[IoT-Developmente](https://github.com/IoT-Developmente) · [estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
+[estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
 
 <sub>© Estevam Souza · Cloud IoT para Indústria 4.0</sub>
